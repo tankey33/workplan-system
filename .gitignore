@@ -1,0 +1,11 @@
+data/
+*.db
+*.db-wal
+*.db-shm
+backups/
+logs/
+config/*.json
+.env
+.venv/
+__pycache__/
+*.pyc
